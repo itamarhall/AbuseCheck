@@ -34,7 +34,7 @@ source venv/bin/activate  # On Windows use `venv\Scripts\activate`
 pip install -r requirements.txt
 ```
 
-Alternatively, you can download the pre‑built Windows executable from the `dist` directory.
+Alternatively, you can download the pre‑built Windows executable from the `Realeases` page.
 
 ## Usage
 
